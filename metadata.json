@@ -1,0 +1,8 @@
+{
+  "name": "TASTIQ Home Kitchen",
+  "description": "Authentic Indian home kitchen food ordering app for TASTIQ HOME KITCHEN in Dharmasagar - 506142.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

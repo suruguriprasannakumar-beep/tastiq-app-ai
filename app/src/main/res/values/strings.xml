@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TASTIQ Home Kitchen</string>
+    <string name="kitchen_brand">TASTIQ HOME KITCHEN</string>
+    <string name="kitchen_location">Dharmasagar - 506142</string>
+    <string name="kitchen_phone">8179024148</string>
+    <string name="kitchen_tagline">Authentic Home-Style Hyderabadi &amp; Telangana Kitchen</string>
+    <string name="normal_delivery_note">Freshly prepared - Delivery in 45-60 mins in Dharmasagar</string>
+    <string name="advance_order_note">Please place order at least 5-6 hours in advance</string>
+    <string name="party_orders_title">Party Orders Available!</string>
+</resources>
